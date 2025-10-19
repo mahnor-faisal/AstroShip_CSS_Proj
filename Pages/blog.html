@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../Styles/blog.css">
+<link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="logo">
+        <a href="../index.html" class="home-link"><strong>
+      <span class="astro">Astro</span><span class="ship">ship</span>
+    </strong>
+  </a>
+</div>
+      <nav class="nav-links" id="navLinks">
+        <div class="dropdown">
+          <!-- Hidden Checkbox -->
+          <input
+            type="checkbox"
+            id="features-toggle"
+            class="dropdown-checkbox"
+          />
+          <!-- Label acts as button -->
+          <label for="features-toggle" class="dropdown-label">
+            Features <i class="fa-solid fa-angle-down"></i>
+          </label>
+          <!-- Dropdown Menu -->
+          <div class="dropdown-menu">
+            <a href="#">Astro Integration</a>
+            <a href="#">Custom Domains</a>
+            <a href="#">Team Collaboration</a>
+            <a href="#">Advanced Analytics</a>
+          </div>
+        </div>
+
+        <a href="../Pages/pricing.html">Pricing</a>
+        <a href="../Pages/about.html">About</a>
+        <a href="../Pages/blog.html">Blog</a>
+        <a href="../Pages/contact.html">Contact</a>
+        <a href="#" class="pro">Pro Version<span class="new">NEW</span></a>
+      </nav>
+      <div class="nav-actions">
+        <button class="login">Log in</button>
+        <button class="signup">Sign up</button>
+        <i class="fa-solid fa-bars menu-icon"></i>
+      </div>
+    </header>
+<!-- Hero Section -->
+    <section class="blog-hero">
+        <div class="container">
+            <h1>Our Blog</h1>
+            <p>We write about building startups and thoughts going on our mind.</p>
+        </div>
+    </section>
+
+    <!-- Blog Posts -->
+    <section class="blog-posts">
+        <div class="container">
+            <!-- First Blog Post -->
+            <div class="blog-post">
+                <div class="post-image">
+                    <img src="../asserts/picture1.webp" alt="Data Structures & Algorithms">
+                </div>
+                <div class="post-content">
+                    <span class="post-category">COURSES</span>
+                    <h2 class="post-title">Introduction to the Essential Data Structures & Algorithms</h2>
+                    <div class="post-meta">
+                        <span class="post-author">Marcel Ziemann</span>
+                        <span class="post-date">• Wed Nov 08 2022</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- Second Blog Post -->
+            <div class="blog-post">
+                <div class="post-image">
+                    <img src="../asserts/cs.jpg" alt="Full Stack Web Development">
+                </div>
+                <div class="post-content">
+                    <span class="post-category">TUTORIALS</span>
+                    <h2 class="post-title">The Complete Guide to Full Stack Web Development</h2>
+                    <div class="post-meta">
+                        <span class="post-author">Janezès Lynch</span>
+                        <span class="post-date">• Tue Nov 08 2022</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- Third Blog Post -->
+            <div class="blog-post">
+                <div class="post-image">
+                    <img src="../asserts/frontend.jpg" alt="Frontend Master">
+                </div>
+                <div class="post-content">
+                    <span class="post-category">TUTORIALS</span>
+                    <h2 class="post-title">How to become a Frontend Master</h2>
+                    <div class="post-meta">
+                        <span class="post-author">Connor Lopez</span>
+                        <span class="post-date">• Mon Nov 07 2022</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- Fourth Blog Post -->
+            <div class="blog-post">
+                <div class="post-image">
+                    <img src="../asserts/laptop.jpg" alt="Typography Example">
+                </div>
+                <div class="post-content">
+                    <span class="post-category">TECHNOLOGY</span>
+                    <h2 class="post-title">Typography Example Post</h2>
+                    <div class="post-meta">
+                        <span class="post-author">Charles North</span>
+                        <span class="post-date">• Sat Nov 05 2022</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!--footer-->
+    <footer class="footer">
+       <p>Copyright © 2028 Astroship. All rights reserved.</p>
+       <p>Made by WebStemplates</p>
+
+    </footer>
+</body>
+</html>

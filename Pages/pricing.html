@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Astroship</title>
+    <link rel="stylesheet" href="../Styles/pricing.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="logo">
+        <a href="../index.html" class="home-link"><strong>
+      <span class="astro">Astro</span><span class="ship">ship</span>
+    </strong>
+  </a>
+</div>
+      <nav class="nav-links" id="navLinks">
+        <div class="dropdown">
+          <!-- Hidden Checkbox -->
+          <input
+            type="checkbox"
+            id="features-toggle"
+            class="dropdown-checkbox"
+          />
+          <!-- Label acts as button -->
+          <label for="features-toggle" class="dropdown-label">
+            Features <i class="fa-solid fa-angle-down"></i>
+          </label>
+          <!-- Dropdown Menu -->
+          <div class="dropdown-menu">
+            <a href="#">Astro Integration</a>
+            <a href="#">Custom Domains</a>
+            <a href="#">Team Collaboration</a>
+            <a href="#">Advanced Analytics</a>
+          </div>
+        </div>
+
+        <a href="../Pages/pricing.html">Pricing</a>
+        <a href="../Pages/about.html">About</a>
+        <a href="../Pages/blog.html">Blog</a>
+        <a href="../Pages/contact.html">Contact</a>
+        <a href="#" class="pro">Pro Version<span class="new">NEW</span></a>
+      </nav>
+      <div class="nav-actions">
+        <button class="login">Log in</button>
+        <button class="signup">Sign up</button>
+        <i class="fa-solid fa-bars menu-icon"></i>
+      </div>
+    </header>
+<!--hero sec start-->
+     <section class="pricing-hero">
+        <div class="container">
+            <h1>Pricing</h1>
+            <p>Simple & Predictable pricing. No Surprises.</p>
+        </div>
+    </section>
+ <!-- Pricing Cards -->
+    <div class="container">
+        <div class="pricing-cards">
+            <!-- Personal Plan -->
+            <div class="pricing-card">
+                <h3 class="plan-name">Personal</h3>
+                <div class="plan-price">
+                    <span class="price-amount">Free</span>
+                </div>
+                <ul class="features-list">
+                    <li><i class="fas fa-check"></i> Lifetime free</li>
+                    <li><i class="fas fa-check"></i> Up to 3 users</li>
+                    <li><i class="fas fa-check"></i> Unlimited Pages</li>
+                    <li><i class="fas fa-check"></i> Astro Sub domain</li>
+                    <li><i class="fas fa-check"></i> Basic Integrations</li>
+                    <li><i class="fas fa-check"></i> Community Support</li>
+                </ul>
+                <a href="#" class="btn btn-outline">Get Started</a>
+            </div>
+            
+            <!-- Startup Plan -->
+            <div class="pricing-card">
+                <div class="featured-badge">Most Popular</div>
+                <h3 class="plan-name">Startup</h3>
+                <div class="plan-price">
+                    <span class="price-amount">$19</span>
+                    <span class="price-period">/month</span>
+                </div>
+                <ul class="features-list">
+                    <li><i class="fas fa-check"></i> All Free Features</li>
+                    <li><i class="fas fa-check"></i> Up to 20 users</li>
+                    <li><i class="fas fa-check"></i> 20 Custom domains</li>
+                    <li><i class="fas fa-check"></i> Unlimited Collaborators</li>
+                    <li><i class="fas fa-check"></i> Advanced Integrations</li>
+                    <li><i class="fas fa-check"></i> Priority Support</li>
+                </ul>
+                <a href="#" class="btn btn-primary">Get Started</a>
+            </div>
+            
+            <!-- Enterprise Plan -->
+            <div class="pricing-card">
+                <h3 class="plan-name">Enterprise</h3>
+                <div class="plan-price">
+                    <span class="price-amount">Custom</span>
+                </div>
+                <ul class="features-list">
+                    <li><i class="fas fa-check"></i> All Pro Features</li>
+                    <li><i class="fas fa-check"></i> Unlimited Custom domains</li>
+                    <li><i class="fas fa-check"></i> 98.99% Uptime SLA</li>
+                    <li><i class="fas fa-check"></i> SAML & SSO Integration</li>
+                    <li><i class="fas fa-check"></i> Dedicated Account Manager</li>
+                    <li><i class="fas fa-check"></i> 24/7 Phone Support</li>
+                </ul>
+                <a href="#" class="btn btn-outline">Contact us</a>
+            </div>
+        </div>
+    </div>
+  
+    
+<!--footer-->
+    <footer class="footer">
+       <p>Copyright © 2028 Astroship. All rights reserved.</p>
+       <p>Made by WebStemplates</p>
+
+    </footer>
+  </body>
+</html>

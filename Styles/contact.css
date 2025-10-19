@@ -1,0 +1,385 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', Arial, sans-serif;
+}
+
+body {
+  background-color: #fff;
+  color: #111;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  border-bottom: 1px solid #eee;
+  position: relative;
+}
+
+.logo a {
+  text-decoration: none;
+  font-size: 20px;
+  color: #222;
+}
+
+.logo .astro {
+  color:oklch(.279 .041 260.031);   /* black */
+}
+
+.logo .ship {
+  color:oklch(.554 .046 257.417);   /* gray */
+}
+
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #555;
+  font-size: 15px;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: #000;
+}
+
+.pro {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.new {
+  background-color: #cfcfff;
+  color: #444;
+  font-size: 11px;
+  padding: 2px 5px;
+  border-radius: 8px;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.login {
+  border: none;
+  background: none;
+  color: #111;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.signup {
+  background-color: #111;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.menu-icon {
+  display: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+
+/* Dropdown Container */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* Hide the checkbox */
+.dropdown-checkbox {
+  display: none;
+}
+
+/* Label (button jese kaam karega) */
+.dropdown-label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  border-radius: 6px;
+  padding: 10px 0;
+  min-width: 180px;
+  display: none;
+  flex-direction: column;
+  /* z-index: 100; */
+}
+
+.dropdown-menu a {
+  padding: 10px 15px;
+  text-decoration: none;
+  color: #111;
+  font-size: 15px;
+}
+
+.dropdown-menu a:hover {
+  background: #f5f5f5;
+}
+
+/* 👇 Jab checkbox checked hoga tab menu dikhega */
+.dropdown-checkbox:checked ~ .dropdown-menu {
+  display: flex;
+}
+
+ /* Hero Section */
+        .contact-hero {
+            padding: 64px 0 0;
+            text-align: center;
+            background-color: white;
+        }
+
+        .contact-hero h1 {
+            font-size: 48px;
+            margin-bottom: 16px;
+            color: black;
+        }
+
+        .contact-hero p {
+            font-size: 18px;
+            color: oklch(.446 .043 257.281);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            padding: 0;
+            background-color: #fff;
+        }
+
+        .contact-container {
+            display: flex;
+            gap: 40px;
+            max-width: 1000px;
+            margin: 64px 172px 0;
+        }
+
+        .contact-info {
+            flex: 1;
+        }
+
+        .contact-info h2 {
+            font-size: 24px;
+            margin-bottom: 12px;
+            color: oklch(.278 .033 256.848);
+        }
+
+        .contact-info > p {
+            color: oklch(.554 .046 257.417);
+            margin-bottom: 20px;
+            font-size: 18px;
+        }
+
+        .contact-details {
+            list-style: none;
+            margin-bottom: 40px;
+        }
+
+        .contact-details li {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 8px;
+            color: oklch(0.446 0.03 256.802);
+        }
+
+        
+        .contact-form {
+            flex: 1;
+            background-color:#fff;
+            padding: 40px;
+            padding-top: 10px;
+            /* border-radius: 12px; */
+            /* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); */
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid oklch(.446 .043 257.281);
+            border-radius: 6px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+
+        textarea.form-control {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .divider {
+            height: 1px;
+            width: 100%;
+            margin: 40px 0;
+        }
+
+                /*submit btn*/
+
+        .btn-primary {
+            background-color: black;
+            color:white;
+        }
+
+         .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            cursor: pointer;
+            border: 2px solid black;
+            text-align: center;
+        }
+
+
+/*footer*/
+.footer{
+margin: 80px 0;
+text-align: center;
+color:oklch(0.554 0.046 257.417);
+}
+
+/* Responsive */
+.nav-actions .fa-bars{
+  display: none;
+}
+
+/*Mobile*/
+@media (max-width: 767px) {
+  /* Navbar */
+  .nav-links,
+  .nav-actions button {
+    display: none;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+
+  .navbar {
+    padding: 15px 20px;
+  }
+
+  /* Contact Section */
+  .contact-container {
+    flex-direction: column;   /* ✅ row → column */
+    margin: 40px 20px 0;      /* ✅ side spacing kam */
+    gap: 5px;                /* ✅ gap thoda kam */
+  }
+
+  .contact-info,
+  .contact-form {
+    width: 100%;             /* ✅ full width on mobile */
+  }
+
+  .contact-info h2 {
+    text-align: left;
+  }
+
+  .contact-info p,
+  .contact-details {
+    text-align: left;
+  }
+  
+  .contact-details li {
+    justify-content: left; /* ✅ icons bhi center align honge */
+  }
+
+  .nav-actions .fa-bars {
+    display: inline-block;
+  }
+  
+}
+
+/*tab*/
+@media (min-width: 768px) and (max-width: 1023px) {
+  .navbar {
+    padding: 15px 30px;     /* ✅ less padding */
+  }
+
+  .nav-links {
+    gap: 15px;              /* ✅ kam gap */
+  }
+
+  .nav-actions .signup {
+    padding: 6px 12px;
+  }
+
+  /* Contact Section */
+  .contact-container {
+    margin: 40px 40px 0;   /* ✅ PC se kam margin */
+    gap: 20px;
+  }
+
+  .contact-info h2 {
+    font-size: 22px;
+  }
+
+  .contact-info p {
+    font-size: 16px;
+  }
+
+  .form-control {
+    padding: 10px 12px;
+  }
+}
+
+
+/*pc*/
+@media (min-width: 1024px) {
+  .navbar {
+    padding: 20px 60px;
+  }
+
+  .nav-links {
+    display: flex;
+  }
+
+  .nav-actions {
+    display: flex;
+  }
+
+  .contact-container {
+    margin: 64px 172px 0;
+    flex-direction: row;
+    gap: 40px;
+  }
+}

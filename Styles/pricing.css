@@ -1,0 +1,360 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', Arial, sans-serif;
+}
+
+body {
+  background-color: #fff;
+  color: #111;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  border-bottom: 1px solid #eee;
+  position: relative;
+}
+
+.logo a {
+  text-decoration: none;
+  font-size: 20px;
+  color: #222;
+}
+
+.logo .astro {
+  color:oklch(.279 .041 260.031);   /* black */
+}
+
+.logo .ship {
+  color:oklch(.554 .046 257.417);   /* gray */
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #555;
+  font-size: 15px;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: #000;
+}
+
+.pro {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.new {
+  background-color: #cfcfff;
+  color: #444;
+  font-size: 11px;
+  padding: 2px 5px;
+  border-radius: 8px;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.login {
+  border: none;
+  background: none;
+  color: #111;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.signup {
+  background-color: #111;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.menu-icon {
+  display: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+
+/* Dropdown Container */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* Hide the checkbox */
+.dropdown-checkbox {
+  display: none;
+}
+
+/* Label (button jese kaam karega) */
+.dropdown-label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  border-radius: 6px;
+  padding: 10px 0;
+  min-width: 180px;
+  display: none;
+  flex-direction: column;
+  z-index: 100;
+}
+
+.dropdown-menu a {
+  padding: 10px 15px;
+  text-decoration: none;
+  color: #111;
+  font-size: 15px;
+}
+
+.dropdown-menu a:hover {
+  background: #f5f5f5;
+}
+
+/* 👇 Jab checkbox checked hoga tab menu dikhega */
+.dropdown-checkbox:checked ~ .dropdown-menu {
+  display: flex;
+}
+
+ /* Price Hero Section */
+        .pricing-hero {
+            padding: 64px 0 0px;
+            text-align: center;
+            background-color: white;
+        }
+
+        .pricing-hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            color: black;
+        }
+
+        .pricing-hero p {
+            font-size: 18px;
+color: oklch(.446 .043 257.281);
+            max-width: 600px;
+            margin: 0 auto;
+            margin-bottom: 48px
+        }
+
+        /* Pricing Cards */
+        .pricing-cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin: 10px 0;
+        }
+
+        .pricing-card {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            padding: 40px 30px;
+            flex: 1;
+            min-width: 280px;
+            max-width: 350px;
+            border: 1px solid oklch(.928 .006 264.531);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .pricing-card.featured {
+            position: relative;
+        }
+
+        .featured-badge {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .plan-name {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: oklch(0.707 0.022 261.325);
+            text-align: center;
+        }
+
+        .plan-price {
+            display: flex;
+            align-items: baseline;
+            margin-bottom: 20px;
+            justify-content:center;
+        }
+
+        .price-amount {
+            text-align: center;
+            font-size: 36px;
+            font-weight: 700;
+            color: black;
+        }
+
+        .price-period {
+            color: black;
+            margin-left: 5px;
+        }
+
+        .features-list {
+            list-style: none;
+            margin-bottom: 30px;
+            flex-grow: 1;
+        }
+
+        .features-list li {
+            margin-bottom: 12px;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .features-list i {
+            color: green;
+            margin-right: 10px;
+            margin-top: 3px;
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 1px solid black;
+            color: black;
+        }
+
+        
+
+        .btn-primary {
+            background-color: black;
+            color:white;
+        }
+
+         .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            cursor: pointer;
+            border: 2px solid black;
+            text-align: center;
+        }
+
+/*footer*/
+.footer{
+margin: 80px 0;
+text-align: center;
+color:oklch(0.554 0.046 257.417);
+}
+
+/* Responsive */
+.nav-actions .fa-bars{
+  display: none;
+}
+
+/* 📱 Mobile View */
+@media (max-width: 767px) {
+  .nav-links,
+  .nav-actions button {
+    display: none;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+
+  .navbar {
+    padding: 15px 20px;
+  }
+
+  .pricing-cards {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .pricing-card {
+    width: 90%;
+    max-width: 400px;
+  }
+
+  .pricing-hero h1 {
+    font-size: 32px;
+  }
+  .nav-actions .fa-bars {
+    display: inline-block;
+  }
+}
+
+/* 📱 Tablet View */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .navbar {
+    padding: 15px 30px;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .nav-actions .signup {
+    padding: 6px 12px;
+  }
+
+  .pricing-cards {
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .pricing-card {
+    max-width: 300px;
+    padding: 30px 20px;
+  }
+
+  .pricing-hero h1 {
+    font-size: 40px;
+  }
+}
+
+/* 💻 Desktop View */
+@media (min-width: 1024px) {
+  .nav-links {
+    display: flex;
+  }
+  .nav-actions {
+    display: flex;
+  }
+}

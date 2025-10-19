@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Astroship</title>
+    <link rel="stylesheet" href="../Styles/contact.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="logo">
+        <a href="../index.html" class="home-link"><strong>
+      <span class="astro">Astro</span><span class="ship">ship</span>
+    </strong>
+  </a>
+</div>
+      <nav class="nav-links" id="navLinks">
+        <div class="dropdown">
+          <!-- Hidden Checkbox -->
+          <input
+            type="checkbox"
+            id="features-toggle"
+            class="dropdown-checkbox"
+          />
+          <!-- Label acts as button -->
+          <label for="features-toggle" class="dropdown-label">
+            Features <i class="fa-solid fa-angle-down"></i>
+          </label>
+          <!-- Dropdown Menu -->
+          <div class="dropdown-menu">
+            <a href="#">Astro Integration</a>
+            <a href="#">Custom Domains</a>
+            <a href="#">Team Collaboration</a>
+            <a href="#">Advanced Analytics</a>
+          </div>
+        </div>
+
+        <a href="../Pages/pricing.html">Pricing</a>
+        <a href="../Pages/about.html">About</a>
+        <a href="../Pages/blog.html">Blog</a>
+        <a href="../Pages/contact.html">Contact</a>
+        <a href="#" class="pro">Pro Version<span class="new">NEW</span></a>
+      </nav>
+      <div class="nav-actions">
+        <button class="login">Log in</button>
+        <button class="signup">Sign up</button>
+        <i class="fa-solid fa-bars menu-icon"></i>
+      </div>
+    </header>
+
+   <!-- Hero Section -->
+    <section class="contact-hero">
+      <div class="container">
+        <h1>Contact</h1>
+        <p>We are here to help.</p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+      <div class="container">
+        <div class="contact-container">
+          <div class="contact-info">
+            <h2>Contact Astroship</h2>
+            <p>
+              Have something to say? We are here to help. Fill up the form or
+              send email or call phone.
+            </p>
+
+            <ul class="contact-details">
+              <li>
+                <i class="fa-solid fa-location-dot"></i>
+                <span>1734 Sanfransico, CA 93063</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-envelope"></i>
+                <span>hello@astroshipstarter.com</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-phone"></i> <span>+1 (987) 4587 899</span>
+              </li>
+            </ul>
+
+            <div class="divider"></div>
+          </div>
+
+          <div class="contact-form">
+            <form>
+              <div class="form-group">
+                <!-- <label for="fullName">Full Name</label> -->
+                <input
+                  type="text"
+                  id="fullName"
+                  class="form-control"
+                  placeholder="Full Name"
+                />
+              </div>
+
+              <div class="form-group">
+                <!-- <label for="email">Email Address</label> -->
+                <input
+                  type="email"
+                  id="email"
+                  class="form-control"
+                  placeholder="Email Address"
+                />
+              </div>
+
+              <div class="form-group">
+                <!-- <label for="message">Your Message</label> -->
+                <textarea
+                  id="message"
+                  class="form-control"
+                  placeholder="Your Message"
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+<!--footer-->
+    <footer class="footer">
+       <p>Copyright © 2028 Astroship. All rights reserved.</p>
+       <p>Made by WebStemplates</p>
+
+    </footer>
+  </body>
+</html>
